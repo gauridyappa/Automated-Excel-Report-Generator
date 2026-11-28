@@ -1,0 +1,8 @@
+.DS_Store
+**/.local/
+Solution/userProfile/
+**/*.xlsx
+**/Input/
+**/Output/
+
+**/.entities/EntitiesBundle.*.zip
